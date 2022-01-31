@@ -13,20 +13,5 @@ The Kinetic Xylophone is an interactive instrument, which plays music with motor
 3.legos
 
 #1.2.1 Cramp rocker automated xylophone
-  The xylophone which can be played automatically by using extended robotic arms and DC motors 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# 1.2.2 slider mechanism
-    the xylophone is connected to movable slider so which can move tuning sticks for producing sounds.
+  The xylophone which can be played automatically by using extended robotic arms and DC motor
+![xylophone](https://github.com/E-division-2021-2022-odd/Repo-10/blob/main/wiki_images/xylophone-01.jpg)
