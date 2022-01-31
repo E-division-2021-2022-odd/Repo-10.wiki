@@ -17,3 +17,4 @@ The Kinetic Xylophone is an interactive instrument, which plays music with motor
 
 # 1.2.2 sliding mechanism
 the xylophone play automatically by the help of slider it moves by itself and produce sounds .
+![xylophone](https://github.com/E-division-2021-2022-odd/Repo-10/blob/main/xylophone%202.jpg?raw=true)
