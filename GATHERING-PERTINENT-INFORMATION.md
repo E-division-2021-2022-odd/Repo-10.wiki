@@ -8,8 +8,8 @@ The Kinetic Xylophone is an interactive instrument, which plays music with motor
 2.alegra
 
 #1.2 TYPES OF XYLOPHONE MECHANISMS
-1. cramp rocker
-2. slider
+1. cramp rocker mechanism
+2. slider mechanism.
 
 #1.2.1 Cramp rocker automated xylophone
   The xylophone which can be played automatically by using extended robotic arms and DC motor
