@@ -18,3 +18,14 @@ The Kinetic Xylophone is an interactive instrument, which plays music with motor
 # 1.2.2 sliding mechanism
 the xylophone play automatically by the help of slider it moves by itself and produce sounds .
 ![xylophone](https://github.com/E-division-2021-2022-odd/Repo-10/blob/main/xylophone%202.jpg?raw=true)
+
+## 1.3 VARIOUS COMPONENTS USED FOR THE XYLOPHONE 
+|SL.NO|COMPONENTS|MECHANISM OR WORKING PRINCIPLE|
+|-----|----------|------------------------------|
+|01|IR sensor|to detect the sticks|
+|02|DC motor|for moving of sticks|
+|03|aurdino|for programming|
+|04|breadboards|for the connection purpose|
+
+## 1.3.1 IR SENSOR## 
+
