@@ -27,5 +27,5 @@ the xylophone play automatically by the help of slider it moves by itself and pr
 |03|aurdino|for programming|
 |04|breadboards|for the connection purpose|
 
-## 1.3.1 IR SENSOR
-![xylophone](https://github.com/E-division-2021-2022-odd/Repo-10/commit/2f64f627cc8447c89216c03648e550142b747ed5)
+#  1.3.1 IR SENSOR
+
