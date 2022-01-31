@@ -32,3 +32,7 @@ the xylophone play automatically by the help of slider it moves by itself and pr
 
 
 ![dc](https://github.com/E-division-2021-2022-odd/Repo-10/blob/main/dc-geared-motor-center-shaft-white-gearbox-800x800.jpg)
+
+
+
+![audino](https://github.com/E-division-2021-2022-odd/Repo-10/blob/main/image.jpg)
