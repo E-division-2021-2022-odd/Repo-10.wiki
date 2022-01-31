@@ -28,4 +28,5 @@ the xylophone play automatically by the help of slider it moves by itself and pr
 |04|breadboards|for the connection purpose|
 
 #  1.3.1 IR SENSOR
+![ir](https://github.com/E-division-2021-2022-odd/Repo-10/blob/main/photoelectric-sensor-500x500.jpg)
 
